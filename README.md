@@ -4,6 +4,10 @@ CS undergrad in Chennai, India. Currently a Research Intern at the Madras Instit
 
 ## 🔭 Currently working on
 
+### 🚢 [microvm](https://github.com/harshith-ashok/microvm)
+
+MicroVM is a FastAPI service that provisions and manages Firecracker microVMs through a REST API, using database-enforced idempotency keys and compare-and-set state transitions so duplicate requests and delete-versus-boot races stay correct. It has timeout, cleanup and restart-recovery handling, a swappable simulated or real Firecracker driver, a 1,000,000-cycle load test, and a boot time cut from 10.3 s to 1.1 s.
+
 ### 🔐 [secretscan](https://github.com/harshith-ashok/secretscan) ![Part of XERJ Corpus Hub](https://hub.xerj.org/contributors/harshith-ashok/badge.svg)
 
 A small, dependency-free Python CLI that checks whether a leaked secret is really gone from a repo. Deleting a key in a later commit doesn't remove it from Git history, and your working tree can be clean while the history still leaks.
